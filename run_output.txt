@@ -1,0 +1,16 @@
+30 visit/spending points generated.
+KMeans clusters: 2 DBSCAN clusters: 2 DBSCAN noise: 0
+Iris tree/forest: [{'model': 'Decision Tree', 'dev_accuracy': 0.8947368421052632, 'dev_macro_f1': 0.8968253968253969}, {'model': 'Random Forest', 'dev_accuracy': 0.8947368421052632, 'dev_macro_f1': 0.8968253968253969}]
+Four-model CV: [{'model': 'Decision Tree', 'mean_cv_macro_f1': 0.9531151110098477, 'std_cv_macro_f1': 0.034138786907427096}, {'model': 'Random Forest', 'mean_cv_macro_f1': 0.9464317359054201, 'std_cv_macro_f1': 0.026784849877409648}, {'model': 'AdaBoost', 'mean_cv_macro_f1': 0.9597984861142755, 'std_cv_macro_f1': 0.03904036826789792}, {'model': 'Gradient Boosting', 'mean_cv_macro_f1': 0.9531151110098477, 'std_cv_macro_f1': 0.034138786907427096}]
+Shopping cluster counts: {'KMeans': 3, 'Hierarchical': 3, 'DBSCAN': 3}
+Interpretation: clusters are exploratory patterns, not proven customer categories.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
